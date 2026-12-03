@@ -113,3 +113,4 @@
 {"cost_frac": 0.0, "date": "2026-12-01", "entry_prices": {}, "index": 95.636877, "invested_frac": 0, "label": "SIMULATED broad-pool half-Kelly (no real capital, no orders)", "ts": "2026-12-01T07:50:43+00:00", "type": "construct", "weights": {}}
 {"date": "2026-12-01", "index": 95.636877, "label": "SIMULATED", "ts": "2026-12-01T10:19:25+00:00", "type": "value"}
 {"date": "2026-12-02", "index": 95.636877, "label": "SIMULATED", "ts": "2026-12-02T17:09:45+00:00", "type": "value"}
+{"date": "2026-12-03", "index": 95.636877, "label": "SIMULATED", "ts": "2026-12-03T21:16:26+00:00", "type": "value"}
