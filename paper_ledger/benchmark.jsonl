@@ -111,3 +111,4 @@
 {"closeadj": 738.63, "date": "2026-12-28", "source": "alpaca_daily_adjusted", "symbol": "SPY", "ts": "2026-12-29T04:05:33+00:00"}
 {"closeadj": 736.21, "date": "2026-12-29", "source": "alpaca_daily_adjusted", "symbol": "SPY", "ts": "2026-12-30T02:21:49+00:00"}
 {"closeadj": 729.58, "date": "2026-12-30", "source": "alpaca_daily_adjusted", "symbol": "SPY", "ts": "2026-12-31T02:04:51+00:00"}
+{"closeadj": 723.07, "date": "2026-12-31", "source": "alpaca_daily_adjusted", "symbol": "SPY", "ts": "2027-01-01T02:21:10+00:00"}
